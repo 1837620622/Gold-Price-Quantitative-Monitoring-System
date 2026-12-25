@@ -113,7 +113,7 @@ export function generatePushHtml(snapshot, analysisText, pushType = 'scheduled',
 
   <div class="footer">
     <div>Gold Monitor - 黄金价格智能监控</div>
-    <div>Vx: 1837620622 | 邮箱: chuankangkk1@gmail.com</div>
+    <div>邮箱: chuankangkk1@gmail.com</div>
     <div>开发者：传康KK | 咸鱼/B站：万能程序员</div>
   </div>
 </body>
